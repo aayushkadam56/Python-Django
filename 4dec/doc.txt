@@ -1,0 +1,57 @@
+MVT(model view template):-
+model:- its manageour database tables.
+VIEW:-its for writing business logic(coding).
+TEMPLATE:-its manage htmll pages(desinging).
+
+Setting.:-
+          py file is responsible for all the global code like database connectivity
+          install apps,medi url,middle ware,static file and session managent.
+
+URL.py :-
+        it show path of web application.inside this file
+        routes(path) urls.py file call function of VIEW.py file.
+
+VIEWS.py file:- 
+                inside it we can write logics in form of function.
+                this file is created by user inside the main app folder.
+
+manage.py:-
+            it check the configuration of python and django.it is a main file
+            used to iinteract with your project fro the command line utility.
+            we can manage several commands.
+            1):-python manage.py runserver.
+            2):-python manage.py makemigrations appname.:- it create a migration folder inside your main app
+                                                            inside this folder all the tables created in form of class.
+
+            3):-python manage.py migrate.:-this commande crearte table inside your database.
+
+MODELS.py:-
+            it represent models of web application in the form of classes.
+            it contain no logic only include table structure.
+
+init.py:- 
+         its an empty python file oit is called when the pacakage of
+         one of its module is important.
+
+wsgi.py(webserver gateway interface):-
+                                        this file is used for deploying the project in WSGI.
+                                        it helos communicatuion between your django application and webserver.
+
+asgi.py(asynchronous server gateway interface):-
+                                                used for dploying your project to the webserver in asynchronous way.
+
+difference between project and application:-
+
+1)project:-
+            it is a collection of application.inside the project we can design application as oer our project requirement.
+2)application:-
+               it is a collection of modulwes or forms which is design as per project need.
+
+working flow of django application:-
+----------------------------------------------------------------
+1.)install mysql connector in cmd:-
+        c:/>pip install mysql-connector-python.
+
+2.)install mysql clients
+c:/>pip install mysqlclients
+============================================================
