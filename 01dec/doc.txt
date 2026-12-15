@@ -1,0 +1,108 @@
+Bootstrap Grid system:-
+                    it uses a series of container,rows,columns to layout and align content.
+                    its built with flexbox and is fully responsive.
+---------------------------------------------------------------------------------------------------
+classes accordig to devices:
+===========================================================
+1.xs(extra small) for mobile.
+2.sm(small) for tablet.
+3.md(medium devics) for desktop.
+4.lg(large devices)for laptop.
+-----------------------------------------------------------------------------------------
+standard layout for bootstrap site
+<div class="container">
+   <div class="row">
+      <div class='col--"></div>
+   </div>
+   <div class="row">
+      <div class='col--"></div>
+      <div class='col--"></div>
+   </div>
+</div>
+
+bootstrap grid system divided into 12 columns.
+12 columns=100%width.
+
+1st * mean device class name
+2nd * mean no. of columns
+========================================================
+                    mqSQL commands:-
+    1.for create database {create database databasename}  ex:-create database aayush.
+    ------------------------------------------------------------------------------------
+    2. for use database       {use databasename }         ex:-use aayush.
+    ----------------------------------------------------------------------------------
+    3.for create table      {create table tablename}      ex:-create table student.
+    -----------------------------------------------------------------------------------   
+    4.for insert record {insert into tablename values(value1,value2.....)}  
+                    ex:-insert into stufent values(1,'ram') 
+    -------------------------------------------------------------------------------------
+    5.for display records   {select *from tablename }     ex:- select *from student.
+    ---------------------------------------------------------------------------------------
+    6.   where clause:-for passing condition with select/update/delete command.
+      syntax:-select*/colname from tablename where <condition>
+                        ex:-
+                            1.{select *from student where rollno=1}
+                            2.{select *from student where rollno>=2}
+                            3.{select *from student where rollno<=3}
+                            4.{select *from student where rollno!=1}
+                            5.{select *from student where rollno=1 and name='ram'}
+                            6.{select *from student where rollno=3 or name='ram'}
+===================================================================================================
+mny sql commands:-
+1.for add new column inexisting table .
+      syntax:-
+               alter table tablename add colname datatype
+      ex:- alter table student add age int
+      --------------------------------------------------
+2. updata command used to modify an existing reord.
+(i)to updata all rows.
+   syntax:-
+            update tablename set colname1=value.colname1=value
+   ex:- update student set age=20.
+         update student set age=20 where rollno>=1.
+------------------------------------------------------------------------
+3. Delete command:- for remove record from table
+   (i).for delete all rows 
+      syntax:-
+            delete from tablename
+      ex:-delete from student
+   (ii)for delete specified rows
+      syntax:-
+            delete from tablename where condition.
+            delete from student where roll=102
+-------------------------------------------------------------------------
+Primary key:
+         =>can not be null.
+         =>can not be duplicate.
+      synatx:-
+            create table tablename
+         (colname1 datatype primary key,
+           colname2 datatype.....
+           )
+         ex:-create table student1
+         (
+            rolno int primary key,
+            name varchar(20),
+            age int
+         )
+   =====================================================================
+   unique Key:-
+               =>in unique key records can be null
+               => multiple nu;l value can not accepted
+               =>can be allowed duplicate calues
+               exp:-
+                     create table state
+---------------------------------------------------------------------------------
+Aggregation function
+1.max():-it returns max value of specified column.
+2.min():-it returns min value of specified column
+3.sum():-it returns sum value of specified column.
+4.count():-to count total no. of record of specified column.
+5.avg():- to count average.
+
+exp:-
+1.select max(marks) as maxmarks from student2.
+2.select min(marks) as minmarks from student2.
+3.select count * as totalrow  from student2.
+4.select sum(salary) as totalsalary from student2.
+5.select avg(salary) as avg of salary from student2.
