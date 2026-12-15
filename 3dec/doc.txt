@@ -1,0 +1,17 @@
+Django:--its a python based web application development framework it is used to develope web based
+        application by following trending real world requirement.
+
+        Trending mean all advance features like reuseability,gateway api,
+        modules,version and documentstion are available free of cost.
+
+        python is used to create variety of application like console,windows,webs based
+        Applcation ect.here we use Django for create web application.
+
+        these type of application is accessible via www or internet.
+
+        Feature of Django:-
+        1):- it is a open sourse software.
+        2):-it is based on mvt(model view template) architecture.
+        3):-it is platform independent.
+        4):-it provide ppredefined function for kried.
+        5):-it is based on hot reloading feature.
